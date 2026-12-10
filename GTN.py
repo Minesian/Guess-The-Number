@@ -1,3 +1,5 @@
+# Made by Minesian. Github: github.com/Minesian
+
 import random as rd
 
 # the game
@@ -25,15 +27,22 @@ def gtn():
         print("You lost!")
         print("The number was:", n)
 
-# replay
+#redo
+running = True
+
+while running:
+
+    gtn()
+
     while True:
-        rpl = input("Replay? (y/n): ")
-        if rpl == "y":
-            gtn()
-        elif rpl == "n":
-            print("Thanks for playing!")
+        again = input("Replay? (y/n): ")
+        if again == "y":
             break
+
+        if again == "n":
+            running = False
+            print("Done.")
+            break
+
         else:  
             print("Invalid input. Please enter 'y' or 'n'.")
-
-gtn()
